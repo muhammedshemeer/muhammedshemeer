@@ -55,7 +55,7 @@ EDUCATION    = B.Tech AI & ML @ DSU
   <a href="https://www.linkedin.com/in/mohammed-shameer-aiml/"><img src="https://img.shields.io/badge/LinkedIn-Mohammed_Shameer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shemushemeer47@gmail.com"><img src="https://img.shields.io/badge/Email-shemushemeer47@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-<p align="center">
+<p>
   <a href="https://github.com/muhammedshemeer"><img src="https://img.shields.io/badge/GitHub-@muhammedshemeer-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://www.instagram.com/shameer_aslam_/"><img src="https://img.shields.io/badge/Instagram-@shameer__aslam_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
