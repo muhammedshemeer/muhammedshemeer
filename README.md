@@ -60,8 +60,8 @@ EDUCATION    = B.Tech AI & ML @ DSU
   <a href="https://github.com/muhammedshemeer"><img src="https://img.shields.io/badge/GitHub-@muhammedshemeer-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://www.instagram.com/shameer_aslam_/"><img src="https://img.shields.io/badge/Instagram-@shameer__aslam_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-
+<p  align="center">
 - 📧 Email: [shemushemeer47@gmail.com](mailto:shemushemeer47@gmail.com)
 - 🔗 LinkedIn: [linkedin.com/in/mohammed-shameer-aiml](https://www.linkedin.com/in/mohammed-shameer-aiml/)
-
+</p>
 <p  align="center"><sub>Mohammed Shameer M · AI/ML Engineer · Profile visuals via <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
