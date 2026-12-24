@@ -10,10 +10,7 @@
 
 <pre><code>ROLE         = AI/ML Engineer
 FOCUS        = LLMs · Computer Vision · Deep Learning
-EDUCATION    = B.Tech AI & ML @ DSU
-RESEARCH     = IEEE Access
-PUBLIC_REPOS = 5
-COMMUNITY    = 2 followers</code></pre>
+EDUCATION    = B.Tech AI & ML @ DSU</code></pre>
 
 AI/ML Engineer | Building intelligent systems with LLMs, CV & Deep Learning | B.Tech AI&ML @ DSU | Research @ IEEE Access
 
