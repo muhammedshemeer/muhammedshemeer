@@ -29,6 +29,7 @@ EDUCATION    = B.Tech AI & ML @ DSU
 ## 🚀 Featured Projects
 
 - 🛡️ **[AI_Safety_Guardian](https://github.com/muhammedshemeer/AI_Safety_Guardian)** — Real-time fall & fire detection system using YOLOv8, OpenCV, and Streamlit. Features audio alarms and automated email alerts.
+- 🔐 **[SafeSearchAI-Risk-Aware-Chatbot](https://github.com/muhammedshemeer/SafeSearchAI-Risk-Aware-Chatbot)** — Risk-aware AI chatbot that classifies every query in real time with a 5-layer hybrid LLM + keyword detection system (Llama 3.1 8B via Cerebras API), colour-coded Safe / Sensitive / Harmful response cards, built with Kotlin, Jetpack Compose & Firebase.
 - 📋 **[Attendance-System](https://github.com/muhammedshemeer/Attendance-System)** — Face-recognition based attendance system with real-time logging and HTML dashboard · [Live demo](https://muhammedshemeer.github.io/Attendance-System)
 - 🌊 **[WaveCast](https://github.com/muhammedshemeer/WaveCast)** — CNN-LSTM deep learning model for ocean wave height prediction | Trained on NOAA NDBC Station 46059 | R²=0.9985 | Streamlit Dashboard
 - 📊 **[DataLens-EDA-Studio](https://github.com/muhammedshemeer/DataLens-EDA-Studio)** — Interactive EDA web app built with Streamlit for data visualization, statistical analysis, and machine learning insights.
