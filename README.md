@@ -63,4 +63,4 @@ EDUCATION    = B.Tech AI & ML @ DSU
 - 📧 Email: [shemushemeer47@gmail.com](mailto:shemushemeer47@gmail.com)
 - 🔗 LinkedIn: [linkedin.com/in/mohammed-shameer-aiml](https://www.linkedin.com/in/mohammed-shameer-aiml/)
 
-<p align="center"><sub>Mohammed Shameer M · AI/ML Engineer · Profile visuals via <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align><sub>Mohammed Shameer M · AI/ML Engineer · Profile visuals via <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
