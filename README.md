@@ -52,7 +52,7 @@ EDUCATION    = B.Tech AI & ML @ DSU
 
 ## 📫 Connect With Me
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/mohammed-shameer-aiml/"><img src="https://img.shields.io/badge/LinkedIn-Mohammed_Shameer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shemushemeer47@gmail.com"><img src="https://img.shields.io/badge/Email-shemushemeer47@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
