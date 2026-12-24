@@ -26,10 +26,6 @@ EDUCATION    = B.Tech AI & ML @ DSU
   <img src="https://www.gitskins.com/api/section/stats?username=muhammedshemeer&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F107421252%3Fu%3Dd03be48b946c55874826ddf3809537b9eb053f5f%26v%3D4" alt="muhammedshemeer stats visual" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedshemeer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
 ## 🚀 Featured Projects
 
 - 🛡️ **[AI_Safety_Guardian](https://github.com/muhammedshemeer/AI_Safety_Guardian)** — Real-time fall & fire detection system using YOLOv8, OpenCV, and Streamlit. Features audio alarms and automated email alerts.
