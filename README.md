@@ -12,8 +12,6 @@
 FOCUS        = LLMs · Computer Vision · Deep Learning
 EDUCATION    = B.Tech AI & ML @ DSU</code></pre>
 
-AI/ML Engineer | Building intelligent systems with LLMs, CV & Deep Learning | B.Tech AI&ML @ DSU | Research @ IEEE Access
-
 🌱 Currently learning: advanced LLM systems and real-time computer vision deployment  
 💬 Ask me about: Python, YOLOv8, OpenCV, Streamlit, face recognition and deep learning  
 ⚡ Fun fact: I like turning AI models into working apps people can actually open and use — not just notebooks.
